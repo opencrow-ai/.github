@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/opencrow-ai/.github/main/profile/assets/opencrow-logo.jpg" alt="opencrow" width="460">
+</p>
+
 # opencrow
 
 ## Self-improving Claude Code
